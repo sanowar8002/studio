@@ -7,14 +7,14 @@ const Navbar = () => {
   return (
     <header className="fixed w-full top-0 z-50 bg-green-100 shadow">
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 h-[80px]">
-        
+
         {/* Logo */}
         <Link to="/" className="flex items-center text-gray-900">
-          <img src="/images/cameraLogo.png" className="h-10 object-contain" alt="" />
+          <img src={`${import.meta.env.BASE_URL}images/cameraLogo.png`} className="h-10 object-contain" alt="" />
           <span className="ml-3 text-3xl text-orange-400">Smart</span>
           <span className="ml-2 text-3xl text-gray-500">Studio</span>
         </Link>
-
+        
         {/* Desktop Nav */}
         <nav className="hidden md:flex gap-12 text-gray-700">
           {["Home", "Blog", "Gallery", "Packages", "About", "Contact"].map(

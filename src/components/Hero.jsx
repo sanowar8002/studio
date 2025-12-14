@@ -40,7 +40,7 @@ const Hero = () => {
     <section id="home" className="h-[90vh] relative">
       {/* Image */}
       <img
-        src="/images/banner.jpeg"
+        src={`${import.meta.env.BASE_URL}images/banner.jpeg`}
         alt="hero"
         className="absolute inset-0 w-full h-full object-cover"
       />
